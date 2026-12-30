@@ -29,7 +29,7 @@ Browser ──1. Load app───────────▶ Amazon S3 (static 
 ## Setup Guide
 1. **DynamoDB:** create `TasksTable` with partition key `taskId` (String).
 2. **Cognito:** create user pool `TaskAppUserPool` with email sign-in and an app client `TaskAppWebClient` without a client secret.
-3. **IAM + Lambda:** create role `LambdaDynamoDBRole` (policy in [`iam/`](iam/lambda-DynamoDb-policy.json)), then deploy [`backend/index.mjs`](backend/index.mjs) as function `TaskHandler`.
+3. **IAM + Lambda:** create role `LambdaDynamoDBRole` (policy in [`iam/`](iam/lambda-DynamoDB-policy.json)), then deploy [`backend/index.mjs`](backend/index.mjs) as function `TaskHandler`.
 4. **API Gateway:** create REST API `TaskApi`, add a Cognito authorizer, a `/tasks` resource with Lambda proxy integration, enable CORS, and deploy to stage `prod`.
 5. **S3:** create a bucket, enable static website hosting and apply the [bucket policy](iam/s3-bucket-policy.json).
 6. **Frontend:** edit the three placeholders in [`front-end/index.html`](front-end/index.html), upload it to the bucket, and open the website endpoint.
