@@ -33,7 +33,7 @@ Browser ──1. Load app───────────▶ Amazon S3 (static 
 4. **API Gateway:** create REST API `TaskApi`, add a Cognito authorizer, a `/tasks` resource with Lambda proxy integration, enable CORS, and deploy to stage `prod`.
 5. **S3:** create a bucket, enable static website hosting and apply the [bucket policy](iam/s3-bucket-policy.json).
 6. **Frontend:** edit the three placeholders in [`front-end/index.html`](front-end/index.html), upload it to the bucket, and open the website endpoint.
-Screenshots for each step are in [`docs/images/`](docs/images/).
+Screenshots for each step are in [`images/`](images/).
 
 
 ## Configuration
@@ -46,9 +46,8 @@ Replace these placeholders in `front-end/index.html`:
 
 
 ## Demo
-![Login](docs/images/11-app-login.png)
-![Tasks](docs/images/12-app-tasks.png)
-
+![Login](images/11-app-login.png)
+![Tasks](images/12-app-tasks.png)
 
 ## Future Improvements
 - Delete button in the UI (the Lambda already supports `DELETE`)
