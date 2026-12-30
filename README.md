@@ -46,8 +46,8 @@ Replace these placeholders in `front-end/index.html`:
 
 
 ## Demo
-![Login](images/11-app-login.png)
-![Tasks](images/12-app-tasks.png)
+![Login](images/app-login.png)
+![Tasks](images/app-tasks.png)
 
 ## Future Improvements
 - Delete button in the UI (the Lambda already supports `DELETE`)
