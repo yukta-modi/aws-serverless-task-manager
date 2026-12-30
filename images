@@ -1,0 +1,13 @@
+01-architecture-diagram.png
+02-dynamodb-table.png
+03-cognito-user-pool.png
+04-cognito-app-client.png
+05-iam-role.png
+06-lambda-function.png	
+07-api-gateway-resources.png	
+08-api-gateway-authorizer.png	
+09-api-gateway-deployed-stage.png	
+10-s3-static-hosting.png
+11-app-login.png	
+12-app-tasks.png	
+13-dynamodb-items.png
