@@ -28,12 +28,12 @@ Browser ──1. Load app───────────▶ Amazon S3 (static 
 
 ## Repository Structure
 ```text
-├── frontend/index.html
-├── backend/lambda/index.mjs
+├── front-end/index.html
+├── backend/index.mjs
 ├── iam/
-│   ├── lambda-dynamodb-policy.json
+│   ├── lambda-DynamoDB-policy.json
 │   └── s3-bucket-policy.json
-└── docs/images/
+└── images/
 ```
 
 
