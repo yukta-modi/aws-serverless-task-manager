@@ -26,6 +26,17 @@ Browser ──1. Load app───────────▶ Amazon S3 (static 
 - Static frontend served directly from S3
 
 
+## Repository Structure
+```text
+├── frontend/index.html
+├── backend/lambda/index.mjs
+├── iam/
+│   ├── lambda-dynamodb-policy.json
+│   └── s3-bucket-policy.json
+└── docs/images/
+```
+
+
 ## Setup Guide
 1. **DynamoDB:** create `TasksTable` with partition key `taskId` (String).
 2. **Cognito:** create user pool `TaskAppUserPool` with email sign-in and an app client `TaskAppWebClient` without a client secret.
@@ -48,7 +59,6 @@ Replace these placeholders in `front-end/index.html`:
 ## Demo
 ![Login](images/app-login.png)
 ![Tasks](images/app-tasks.png)
-
 ## Future Improvements
 - Delete button in the UI (the Lambda already supports `DELETE`)
 - Per-user tasks using the Cognito user ID
